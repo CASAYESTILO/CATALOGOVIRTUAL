@@ -1,16 +1,15 @@
 # Catálogo Virtual
 
-Catálogo web responsive con categorías, búsqueda, productos, descarga y compartición de imágenes.
+Catálogo construida con Next.js y Supabase.
 
-## Desarrollo
+## Configuración
+
+1. Copia `.env.example` a `.env.local`.
+2. Completa `NEXT_PUBLIC_SUPABASE_ANON_KEY` con la clave publishable de Supabase.
+3. Ejecuta las políticas SQL indicadas en la documentación.
+4. Instala y ejecuta:
 
 ```bash
 npm install
 npm run dev
 ```
-
-Abre `http://localhost:3000` y el panel en `/admin`.
-
-## Próximo paso recomendado
-
-La interfaz está lista, pero los datos aún son locales de demostración. Conecta Supabase para añadir autenticación real, base de datos, almacenamiento de imágenes y panel persistente.
